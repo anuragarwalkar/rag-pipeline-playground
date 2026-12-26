@@ -1,0 +1,26 @@
+{
+  "name": "rag-pipeline-playground",
+  "version": "1.0.0",
+  "description": "this is to learn rag",
+  "keywords": [
+    "rag"
+  ],
+  "homepage": "https://github.com/anuragarwalkar/rag-pipeline-playground#readme",
+  "bugs": {
+    "url": "https://github.com/anuragarwalkar/rag-pipeline-playground/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anuragarwalkar/rag-pipeline-playground.git"
+  },
+  "license": "ISC",
+  "author": "anurag",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.21.0"
+  }
+}
